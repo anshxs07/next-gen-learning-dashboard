@@ -1,0 +1,1 @@
+export default function HeroTile(){return <section>Welcome Back</section>}

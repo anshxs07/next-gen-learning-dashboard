@@ -1,0 +1,1 @@
+export default function ActivityTile(){return <section>Activity</section>}
